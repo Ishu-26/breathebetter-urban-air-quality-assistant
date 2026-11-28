@@ -1,0 +1,10 @@
+{
+  "name": "BreatheBetter – Urban Air Quality Assistant",
+  "description": "Mobile-first environmental health assistant helping families navigate urban smog with live Open-Meteo AQI & weather, personalized daily routines, indoor air tips, and impact tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
