@@ -33,6 +33,7 @@ BreatheBetter is a mobile-first Progressive Web App (PWA) built with React, Type
    npm run build
    NODE_ENV=production npm start
    ```
+Visit direct URL: https://breathebetter-urban-air-quality-assistant-15662199194.asia-south1.run.app
 
 ## Configuring Supabase (Free Tier)
 
